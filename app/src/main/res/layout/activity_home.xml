@@ -1,0 +1,138 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="16dp"
+    tools:context=".HomeActivity"
+    android:background="@drawable/homepagebg">
+
+    <TextView
+        android:id="@+id/tv_welcome_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/solidline1"
+        android:layout_marginTop="5dp"
+        android:text="Welcome, [Username]!"
+        android:textColor="#4D3A77"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_welcome_message"
+        android:layout_marginTop="5dp"
+        app:cardCornerRadius="8dp"
+        app:cardElevation="5dp"
+        app:cardBackgroundColor="#fff">
+
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="8dp"
+            android:fontFamily="@font/allerta_stencil"
+            android:padding="8dp"
+            android:text="ADD NEW MORTGAGE OPTION."
+            android:textColor="#4D3A77"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btn_add_mortgage_option"
+            android:layout_width="78dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tv_welcome_message"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"
+            android:layout_marginRight="8dp"
+            android:elevation="5dp"
+             android:layout_gravity="right"
+            android:background="@drawable/buttonbg"
+            android:text="ADD"
+            android:textStyle="bold"
+            android:textColor="#4D3977"
+            android:textSize="16sp" />
+    </androidx.cardview.widget.CardView>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardView2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/cardView1"
+        android:layout_marginTop="5dp"
+        app:cardCornerRadius="8dp"
+        app:cardElevation="5dp"
+        app:cardBackgroundColor="#fff">
+        <TextView
+            android:id="@+id/textView3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_vertical"
+            android:layout_marginStart="8dp"
+            android:fontFamily="@font/allerta_stencil"
+            android:padding="8dp"
+            android:text="FINANCIAL DATA."
+            android:textColor="#4D3A77"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btn_financial_data"
+            android:layout_width="78dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"
+            android:layout_marginRight="8dp"
+            android:elevation="5dp"
+            android:layout_gravity="right"
+            android:background="@drawable/buttonbg"
+            android:text="ADD"
+            android:textStyle="bold"
+            android:textColor="#4D3977"
+            android:textSize="16sp"/>
+    </androidx.cardview.widget.CardView>
+
+
+
+
+    <TextView
+        android:id="@+id/tv_your_options"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/cardView2"
+        android:layout_marginTop="20dp"
+        android:text="Your Explored Mortgage Options:"
+        android:textColor="#4D3A77"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_mortgage_options"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/tv_your_options"
+        android:layout_marginTop="10dp"
+        android:scrollbars="vertical" />
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        app:srcCompat="@drawable/fincaltext" />
+
+    <View
+        android:id="@+id/solidline1"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_below="@id/imageView3"
+        android:layout_marginVertical="8dp"
+        android:background="#FFFFFF" />
+
+</RelativeLayout>

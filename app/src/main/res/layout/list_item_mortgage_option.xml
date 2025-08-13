@@ -1,0 +1,102 @@
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tv_borrow_amount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="3dp"
+            android:text="@string/borrow_amount"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tv_deposit_amount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/deposit_amount"
+            android:textSize="14sp"
+            android:layout_marginTop="5dp"
+            app:layout_constraintStart_toStartOf="@+id/tv_borrow_amount"
+            app:layout_constraintTop_toBottomOf="@+id/tv_borrow_amount" />
+
+        <TextView
+            android:id="@+id/tv_mortgage_years"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:text="@string/years"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="@+id/tv_deposit_amount"
+            app:layout_constraintTop_toBottomOf="@+id/tv_deposit_amount" />
+
+        <TextView
+            android:id="@+id/tv_monthly_payment"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:text="@string/monthly_payment"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="@+id/tv_mortgage_years"
+            app:layout_constraintTop_toBottomOf="@+id/tv_mortgage_years" />
+
+        <TextView
+            android:id="@+id/tv_total_paid"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:text="@string/total_paid"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="@+id/tv_monthly_payment"
+            app:layout_constraintTop_toBottomOf="@+id/tv_monthly_payment" />
+
+        <TextView
+            android:id="@+id/tv_interest_rate_used"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/interest_rate_used"
+            android:layout_marginTop="3dp"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="@+id/tv_total_paid"
+            app:layout_constraintTop_toBottomOf="@+id/tv_total_paid" />
+
+        <Button
+            android:id="@+id/btn_delete_option"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:background="@drawable/deletebuttonbg"
+            android:text="@string/delete"
+            android:textColor="@android:color/holo_red_dark"
+            android:textSize="16sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tv_interest_rate_used" />
+
+        <ImageView
+            android:id="@+id/imageView2"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/borrowing" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>
